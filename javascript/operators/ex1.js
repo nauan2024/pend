@@ -9,7 +9,7 @@ let desconto = 0.1
 // }
 
 
-result = ((preco >100) && (preco * (0.1 - desconto))) || preco 
+result = ((preco > 100) && (preco * (0.1 - desconto))) || preco 
 
 // console.log(preco* desconto)
 // console.log(1 - desconto)
