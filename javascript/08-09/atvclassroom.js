@@ -8,7 +8,7 @@ function calcularPrecoFinal(nomeCliente, valorCompra) {
         console.log(`cliente ${nomeCliente} fez uma compra que superou seu limite do cartão de crédito, pela bagatela ${valorCompra}, 
         todavia, o valor foi com desconto de 10% portanto o valor total é: ${valorCompra * 0.90}`) 
     } else if (valorCompra>=1000){
-        //o codigo poderia acabar só com um else mas vou colocar um else if para evitar valores negativos
+        //o codigo poderia acabar só com um else mas vou mais um else if para evitar valores negativos
         console.log(`cliente ${nomeCliente} fez uma compra que superou seu limite do cartão de crédito, pela bagatela ${valorCompra}, 
         todavia, o valor foi com desconto de 15% portanto o valor total é: ${valorCompra * 0.85}`) 
     } else {
